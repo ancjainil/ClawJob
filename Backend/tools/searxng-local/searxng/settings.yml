@@ -1,0 +1,32 @@
+use_default_settings: true
+
+general:
+  instance_name: "Local SearXNG"
+
+search:
+  safe_search: 0
+  autocomplete: ""
+  formats:
+    - html
+    - json
+
+server:
+  secret_key: "change-this-local-dev-secret-key"
+  limiter: false
+  image_proxy: false
+  public_instance: false
+
+botdetection:
+  ip_limit:
+    link_token: false
+  ip_lists:
+    pass_searxng_org:
+      - "127.0.0.1"
+      - "::1"
+
+redis:
+  url: redis://redis:6379/0
+
+outgoing:
+  request_timeout: 10.0
+  max_request_timeout: 15.0
