@@ -1,0 +1,20 @@
+# macOS
+.DS_Store
+
+# runtime and local data
+.openclaw/
+.trash/
+logs/
+Backend/data/logs/
+
+# Java
+Backend/target/
+
+# Node/Next
+Frontend/node_modules/
+Frontend/.next/
+
+# env files
+.env
+.env.*
+!.env.example
